@@ -51,7 +51,7 @@ def to_hiragana(text: str, **kwargs) -> str:
         return utils.katakana_to_hiragana(text, options)
     
     if utils.is_mixed(text) or utils.is_romaji(text):
-        return to_kana(text.lower(), options)
+        return to_kana(text.lower(), **kwargs)
         
     return utils.katakana_to_hiragana(text, options)
 
@@ -71,7 +71,7 @@ def to_katakana(text: str, **kwargs) -> str:
         return utils.hiragana_to_katakana(text)
         
     if utils.is_mixed(text) or utils.is_romaji(text):
-        hiragana = to_kana(text.lower(), options)
+        hiragana = to_kana(text.lower(), **kwargs)
         return utils.hiragana_to_katakana(hiragana)
         
     return utils.hiragana_to_katakana(text)
