@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wanakana-paison"
+version = "0.1.0"
+authors = [
+  { name="/lmg/ Anon" },
+]
+description = "A Python utility library for Japanese character conversion and detection."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { file="LICENSE" }
+keywords = ["wanakana", "japanese", "romaji", "kana", "hiragana", "katakana", "kanji"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Text Processing :: Linguistic",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/lmg-anon/WanaKanaPaison"
+"Bug Tracker" = "https://github.com/lmg-anon/WanaKanaPaison/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
